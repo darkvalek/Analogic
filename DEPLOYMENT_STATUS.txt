@@ -1,0 +1,24 @@
+ANALOG SELECT v1.2 ChatGPT App package status
+
+READY IN SOURCE:
+- MCP App server source (Streamable HTTP /mcp)
+- MCP Apps UI resource (HTML widget)
+- Tool to open the panel
+- Catalog lookup tool
+- Prompt validation/transfer tool
+- MCP Apps bridge initialization and ui/message handoff
+- 102 film options in the embedded panel and catalog JSON
+
+VALIDATED LOCALLY:
+- Node.js syntax check for server.mjs passed.
+- catalogs.json parses and contains: 102 films, 28 cameras, 8 formats, 17 lenses, 34 lighting options, 8 processes.
+
+NOT COMPLETED FROM THIS environment:
+- npm dependency installation did not finish before the execution timeout.
+- No public HTTPS hosting/tunnel was configured.
+- No ChatGPT Developer Mode app connection or account registration was performed.
+
+NEXT REQUIRED USER-CONTROLLED STEPS:
+1. Run npm install and npm start on a Node.js 22.6+ host.
+2. Expose port 8787 at a trusted HTTPS URL.
+3. Add the MCP URL ending in /mcp through ChatGPT's custom app/connector settings, if enabled for the account.
