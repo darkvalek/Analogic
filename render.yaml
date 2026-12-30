@@ -2,7 +2,7 @@ services:
   - type: web
     name: analog-select-mcp
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /
     envVars:
       - key: NODE_ENV
